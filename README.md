@@ -43,5 +43,7 @@ DISCRETE_PROJECT_F250685_F250695/
 │   ├── LogicSystem.cpp     # Parser, truth tables, equivalence, DNF/CNF, inference
 │   └── main.cpp            # Main menu and program entry point
 ├── Question2_Graphs/
-│   └── main.cpp            # Graph struct, bipartite check, Hamiltonian DFS, Kruskal MST
+│   └── main.cpp            # Main menu and program entry point
+|   └── GraphTheory.cpp     # Graph struct, bipartite check, Hamiltonian DFS, Kruskal MST
+|   └── GraphTheory.h       # Function declarations and constants
 └── README.md
