@@ -10,6 +10,7 @@ const int MAXE = MAXV * MAXV;
 
 string upper(const string& s);
 
+
 struct Graph {
     int n;
     string name[MAXV];
