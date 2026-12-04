@@ -8,8 +8,8 @@ A menu-driven C++ console project implementing core **Discrete Structures** algo
 
 | Roll Number | Name |
 | :--- | :--- |
-| **F250685** | *[Add Member 1 Name]* |
-| **F250695** | *[Add Member 2 Name]* |
+| **F250685** | *MUHAMMAD HASHIM* |
+| **F250695** | *UZWA SHAHID* |
 
 **Repository:** `https://github.com/hashimnagi/DISCRETE_PROJECT_F250685_F250695`
 
